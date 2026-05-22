@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anti-Gravity OS</string>
+    <string name="app_tagline">TV Remote</string>
+    <string name="app_version">v1.0.0</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Welcome to Anti-Gravity OS</string>
+    <string name="onboarding_desc_1">The next generation TV remote experience. Control your entire entertainment universe with futuristic precision.</string>
+    <string name="onboarding_title_2">Discover & Connect</string>
+    <string name="onboarding_desc_2">Automatically find Android TVs on your network. One-tap pairing with military-grade encryption.</string>
+    <string name="onboarding_title_3">AI-Powered Control</string>
+    <string name="onboarding_desc_3">Smart voice assistant, gesture controls, and predictive actions that learn your habits.</string>
+    <string name="onboarding_get_started">INITIALIZE SYSTEM</string>
+    <string name="onboarding_skip">Skip initialization</string>
+
+    <!-- Discovery -->
+    <string name="discovery_scanning">SCANNING NETWORK…</string>
+    <string name="discovery_found_devices">%d DEVICES DETECTED</string>
+    <string name="discovery_no_devices">NO DEVICES FOUND</string>
+    <string name="discovery_refresh">SCAN AGAIN</string>
+    <string name="discovery_device_tv">Android TV</string>
+    <string name="discovery_device_chromecast">Chromecast</string>
+    <string name="discovery_connect">CONNECT</string>
+
+    <!-- Pairing -->
+    <string name="pairing_title">PAIRING SEQUENCE</string>
+    <string name="pairing_enter_code">Enter the code displayed on your TV</string>
+    <string name="pairing_confirm">CONFIRM PAIRING</string>
+    <string name="pairing_success">PAIRING SUCCESSFUL</string>
+    <string name="pairing_failed">PAIRING FAILED</string>
+
+    <!-- Remote -->
+    <string name="remote_power">POWER</string>
+    <string name="remote_volume_up">VOLUME UP</string>
+    <string name="remote_volume_down">VOLUME DOWN</string>
+    <string name="remote_mute">MUTE</string>
+    <string name="remote_home">HOME</string>
+    <string name="remote_back">BACK</string>
+    <string name="remote_assistant">ASSISTANT</string>
+    <string name="remote_play">PLAY</string>
+    <string name="remote_pause">PAUSE</string>
+    <string name="remote_forward">FORWARD</string>
+    <string name="remote_rewind">REWIND</string>
+    <string name="remote_keyboard">KEYBOARD</string>
+    <string name="remote_touchpad">TOUCHPAD</string>
+    <string name="remote_air_mouse">AIR MOUSE</string>
+
+    <!-- Voice -->
+    <string name="voice_listening">LISTENING…</string>
+    <string name="voice_speak_now">SPEAK NOW</string>
+    <string name="voice_processing">PROCESSING…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SYSTEM SETTINGS</string>
+    <string name="settings_devices">DEVICE MANAGEMENT</string>
+    <string name="settings_appearance">APPEARANCE</string>
+    <string name="settings_security">SECURITY</string>
+    <string name="settings_about">ABOUT</string>
+
+    <!-- AI -->
+    <string name="ai_title">AI AUTOMATION</string>
+    <string name="ai_routines">SMART ROUTINES</string>
+    <string name="ai_suggestions">SUGGESTIONS</string>
+    <string name="ai_learning">LEARNING MODE</string>
+</resources>

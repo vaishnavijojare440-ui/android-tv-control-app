@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Cyberpunk Palette -->
+    <color name="black_void">#FF0A0A0A</color>
+    <color name="black_deep">#FF0D1117</color>
+    <color name="black_surface">#FF161B22</color>
+
+    <!-- Neon Cyan -->
+    <color name="neon_cyan">#FF00F0FF</color>
+    <color name="neon_cyan_dim">#4000F0FF</color>
+    <color name="neon_cyan_glow">#8000F0FF</color>
+    <color name="neon_cyan_bright">#FF80FFFF</color>
+
+    <!-- Electric Blue -->
+    <color name="electric_blue">#FF0066FF</color>
+    <color name="electric_blue_dim">#400066FF</color>
+    <color name="electric_blue_glow">#800066FF</color>
+    <color name="electric_blue_bright">#FF66A3FF</color>
+
+    <!-- Purple Glow -->
+    <color name="purple_glow">#FF8B00FF</color>
+    <color name="purple_glow_dim">#408B00FF</color>
+    <color name="purple_glow_neon">#FFB266FF</color>
+    <color name="purple_glow_bright">#FFD9B3FF</color>
+
+    <!-- Magenta Highlights -->
+    <color name="magenta_highlight">#FFFF007F</color>
+    <color name="magenta_highlight_dim">#40FF007F</color>
+    <color name="magenta_highlight_neon">#FFFF66B3</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_green">#FF00FF41</color>
+    <color name="accent_gold">#FFFFD700</color>
+    <color name="accent_red_alert">#FFFF1744</color>
+    <color name="accent_orange">#FFFF6D00</color>
+
+    <!-- Surface / Glass -->
+    <color name="glass_surface">#1AFFFFFF</color>
+    <color name="glass_surface_strong">#33FFFFFF</color>
+    <color name="glass_border">#1A00F0FF</color>
+    <color name="glass_border_active">#4000F0FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFE0F7FA</color>
+    <color name="text_secondary">#B2DFE6F0</color>
+    <color name="text_dim">#60E0F7FA</color>
+    <color name="text_cyan">#FF00F0FF</color>
+    <color name="text_blue">#FF66A3FF</color>
+    <color name="text_purple">#FFB266FF</color>
+
+    <!-- Status -->
+    <color name="status_connected">#FF00FF41</color>
+    <color name="status_disconnected">#FFFF1744</color>
+    <color name="status_pairing">#FFFFD700</color>
+    <color name="status_searching">#FF00F0FF</color>
+</resources>
